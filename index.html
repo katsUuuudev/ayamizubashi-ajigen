@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>4-Koma</title>
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Ajigen-4Koma</h1>
+    <a href="../index.html">← topへ戻る</a>
+  </header>
+
+  <div class="intro">
+    <p>亜次元へようこそ! 当4コマ漫画はこのせかいの御話です。<br></p>
+    <p class="arasuji">あらすじ★：山中に住む女、紋都（Monto）が温泉屋を開業!無名だった彼女の名はすっかり巷で話題に・・・<br></p>
+    <p>自由気ままなキャラクター（と私）に最後までお付き合いください。<br><br><br><br></p>
+    <p>(不定期で更新されます)</p>
+  </div>
+
+  <main id="comic-list" class="comic-list" aria-live="polite"></main>
+
+  <dialog id="viewer" class="viewer">
+    <div class="viewer-bar">
+      <span id="viewer-title"></span>
+      <button id="viewer-close" type="button">閉じる</button>
+    </div>
+    <img id="viewer-img" alt="">
+    <p id="viewer-note" class="viewer-note"></p>
+  </dialog>
+
+  <script src="app.js" defer></script>
+
+  <footer>
+     <p>(c) 2026 Ayamizubashi</p>
+  </footer>
+</body>
+</html>

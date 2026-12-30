@@ -1,0 +1,160 @@
+**,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "custom_font";
+  src: url("font/NotoFrakturrrr.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px 64px;
+  background: #000000;
+  color: #f2f2f2;
+  font-family: "custom_font", sans-serif;
+}
+
+a {
+  color: #ffffff;
+}
+
+footer {
+    text-align: center;
+    padding: 24px 16px;
+}
+
+.site-header {
+  max-width: 820px;
+  margin: 0 auto 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid #d6d3ca;
+  padding-bottom: 12px;
+}
+
+.intro {
+  max-width: 820px;
+  margin: -12px auto 24px;
+  font-size: 1.0rem;
+  line-height: 1.7;
+  color: #ffffff;
+}
+
+.arasuji {
+  color: #ff5e00;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.comic-list {
+  max-width: 820px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.comic-card {
+  background: #000000;
+  border: 1px solid #ffffff;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.comic-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.comic-btn img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+}
+
+.comic-date {
+  font-size: 0.8rem;
+  color: #b5b5b5;
+}
+
+.comic-title {
+  margin: 0;
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+.comic-note {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #d0d0d0;
+  white-space: pre-wrap;
+}
+
+.viewer {
+  width: min(92vw, 760px);
+  max-height: 92vh;
+  overflow: auto;
+  border: 1px solid #ccc;
+  padding: 16px;
+  background: #000000;
+  color: #f2f2f2;
+}
+
+.viewer::backdrop {
+  background: rgba(0, 0, 0, 0.78);
+}
+
+.viewer-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.viewer img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  max-height: none;
+  height: auto;
+  margin: 0 auto;
+}
+
+.viewer-note {
+  margin: 12px 0 0;
+  white-space: pre-wrap;
+  line-height: 1.6;
+}
+
+/*PC表示調整用・・・*/
+@media (min-width: 768px) {
+  .viewer {
+    width: min(92vw, 1280px);
+    max-height: 94vh;
+    padding: 24px;
+  }
+
+  .viewer img {
+    width: 100%;
+    height: auto;
+  }
+}
